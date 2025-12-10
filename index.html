@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy | Premium E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>MikeShop</h1>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="nav-desktop">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#featured">Products</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Cart Icon -->
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+
+            <!-- Hamburger Menu for Mobile -->
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <nav class="nav-mobile" id="navMobile">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#featured">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Premium Quality Products</h2>
+                <p>Discover our curated collection of premium products designed to elevate your everyday life.
+                    Exceptional quality, unbeatable prices.</p>
+                <a href="#featured" class="cta-button">Shop Now</a>
+            </div>
+<div class="hero-image">
+    <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff" alt="Shopping Bags">
+</div>
+
+        </div>
+    </section>
+
+    <!-- Featured Product Section -->
+    <section class="featured-products" id="featured">
+        <div class="container">
+            <h2 class="section-title">Featured Product</h2>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                        alt="Premium Wireless Headphones">
+                </div>
+                <div class="product-info">
+                    <h3 class="product-name">Premium Wireless Headphones</h3>
+                    <p class="product-description">Experience crystal-clear audio with our premium wireless headphones.
+                        Featuring noise cancellation, 30-hour battery life, and ultra-comfortable design for all-day
+                        wear.</p>
+                    <div class="product-price">$149.99</div>
+                    <button class="add-to-cart-btn" data-id="1" data-name="Premium Wireless Headphones"
+                        data-price="149.99">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <!-- Additional products for a more complete page -->
+            <div class="products-grid">
+                <div class="product-item">
+                    <div class="product-item-image">
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                            alt="Smart Watch">
+                    </div>
+                    <h4>Smart Watch Pro</h4>
+                    <p class="product-item-description">Track your fitness and stay connected with our advanced smart
+                        watch.</p>
+                    <div class="product-item-price">$199.99</div>
+                    <button class="add-to-cart-btn" data-id="2" data-name="Smart Watch Pro" data-price="199.99">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-item-image">
+                        <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1064&q=80"
+                            alt="Portable Speaker">
+                    </div>
+                    <h4>Portable Bluetooth Speaker</h4>
+                    <p class="product-item-description">Take your music anywhere with this powerful, waterproof speaker.
+                    </p>
+                    <div class="product-item-price">$89.99</div>
+                    <button class="add-to-cart-btn" data-id="3" data-name="Portable Bluetooth Speaker"
+                        data-price="89.99">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-item-image">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                            alt="Running Shoes">
+                    </div>
+                    <h4>Ultra-Running Shoes</h4>
+                    <p class="product-item-description">Maximum comfort and performance for your running sessions.</p>
+                    <div class="product-item-price">$129.99</div>
+                    <button class="add-to-cart-btn" data-id="4" data-name="Ultra-Running Shoes" data-price="129.99">
+                        <i class="fas fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Popup -->
+    <div class="cart-popup" id="cartPopup">
+        <div class="cart-header">
+            <h3>Your Shopping Cart</h3>
+            <button class="close-cart" id="closeCart">&times;</button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <!-- Cart items will be dynamically added here -->
+            <div class="empty-cart-message">
+                <p>Your cart is empty</p>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                Total: $<span id="cartTotal">0.00</span>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">Proceed to Checkout</button>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title">About MikeShop</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>At MikeShop, we're passionate about bringing you the highest quality products at affordable
+                        prices. Our carefully curated selection is designed to enhance your daily life with
+                        functionality, style, and durability.</p>
+                    <p>Founded in 2025, we've quickly become a trusted name in e-commerce, serving thousands of
+                        satisfied customers worldwide.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1170&q=80"
+                        alt="ShopEasy store">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer/Contact Section -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>MikeShop</h2>
+                    <p>Your trusted online shopping destination</p>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-envelope"></i> support@Mikeshop.com</p>
+                    <p><i class="fas fa-phone"></i> +63 9357768845</p>
+                    <p><i class="fas fa-map-marker-alt"></i> 7113 MikeShop Ramon Magsaysay, ZN</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MikeShop. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
